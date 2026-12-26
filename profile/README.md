@@ -1,12 +1,33 @@
-# mugsun
+<div align="center">
+  <a href="https://docs.mugsun.com/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://docs.mugsun.com/logo-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://docs.mugsun.com/logo.svg" />
+      <img src="https://docs.mugsun.com/logo.svg" alt="Mugsun" width="240" />
+    </picture>
+  </a>
 
-mugsun 是一套可私有化部署的企业级中后台开源平台，涵盖业务后端、管理后台、行为埋点 SDK 与跨端组件库。
+  <p><strong>可私有化部署的企业级全栈开源平台 —— Spring Boot 4 后端、Vue 3 管理后台、Maven 公共基座、行为埋点 SDK、uni-app x 五端组件库、双语文档站与 11 套 AI 工程技能包。</strong></p>
 
-各模块以独立仓库维护，默认全部部署在自有服务器上，不依赖公有云服务。
+  <p>Self-hosted enterprise open-source platform — Spring Boot 4 backend, Vue 3 admin console, Maven core starters, web analytics SDK, uni-app x Vapor UI, bilingual docs &amp; 11 AI Agent Skills.</p>
 
-[文档](https://docs.mugsun.com/) | [English](https://docs.mugsun.com/en/) | [快速开始](https://docs.mugsun.com/guide/getting-started)
+  <p>
+    <a href="https://docs.mugsun.com/">文档</a> |
+    <a href="https://docs.mugsun.com/en/">English</a> |
+    <a href="https://docs.mugsun.com/guide/getting-started">快速开始</a> |
+    <a href="https://docs.mugsun.com/demo">在线演示</a>
+  </p>
+</div>
 
-![管理后台的埋点数据概览页](https://docs.mugsun.com/readme/track-overview.png)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://docs.mugsun.com/screenshots/track/track-overview-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="https://docs.mugsun.com/readme/track-overview.png" />
+    <img src="https://docs.mugsun.com/readme/track-overview.png" alt="Mugsun 管理后台数据概览（亮暗双主题）" width="100%" />
+  </picture>
+</p>
+
+各模块以独立仓库维护，默认全部部署在自有服务器上，不依赖公有云服务；所有开源仓库均采用 MIT 许可证，无加密包、无商业墙。
 
 ## 试用
 
@@ -20,7 +41,7 @@ docker compose -f docker-compose.full.yml run --rm init show
 
 最后一条命令打印管理员口令。打开 <http://127.0.0.1:8088>，用 `admin` 登录。
 
-## 开源仓库（v1.0.0）
+## 开源仓库
 
 ```mermaid
 flowchart LR
@@ -38,17 +59,15 @@ flowchart LR
     BOOT --> REDIS
 ```
 
-| 仓库 | 说明 |
-| --- | --- |
-| [mugsun-boot](https://github.com/mugsun/mugsun-boot) | 模块化单体后端（JDK 21 / Spring Boot 4 / Jackson 3），自带 RBAC、多租户、六方言迁移、工作流、国密加密与可选 AI / GIS / 埋点模块 |
-| [mugsun-pc](https://github.com/mugsun/mugsun-pc) | PC 管理后台，基于 Vue 3 + TypeScript + Vite + Element Plus |
-| [mugsun-core](https://github.com/mugsun/mugsun-core) | 公共内核与 BOM（含 16 个 Spring Boot 4 Starter），已发布至 Maven Central |
-| [mugsun-track](https://github.com/mugsun/mugsun-track) | Web 行为埋点与会话回放 SDK，npm 包名为 `@mugsun/track-web` |
-| [mugsun-uniappx-ui](https://github.com/mugsun/mugsun-uniappx-ui) | uni-app x 蒸汽模式跨端 UI 组件库（151 个组件，覆盖 Android / iOS / HarmonyOS / 小程序 / Web） |
-| [mugsun-docs](https://github.com/mugsun/mugsun-docs) | 官方中英双语文档站 [docs.mugsun.com](https://docs.mugsun.com/) 源码 |
-| [mugsun-skills](https://github.com/mugsun/mugsun-skills) | 官方 AI 编程助手工程技能集 |
-
-以上开源仓库均采用 MIT 许可证。
+| 仓库 | 版本 | 定位 |
+| --- | --- | --- |
+| [mugsun-boot](https://github.com/mugsun/mugsun-boot) | `v1.0.0` | Spring Boot 4 模块化后端（权限、多租户、工作流、埋点、GIS、AI，六库方言） |
+| [mugsun-pc](https://github.com/mugsun/mugsun-pc) | `v1.0.0` | Vue 3.5 + Vite 7 + Element Plus 管理后台，动态菜单权限与亮暗双主题 |
+| [mugsun-core](https://github.com/mugsun/mugsun-core) | `v1.0.0` | Maven Central 公共基座（BOM + 零 Spring 工具包 + 16 个 Spring Boot 4 Starter） |
+| [mugsun-track](https://github.com/mugsun/mugsun-track) | `v1.0.0` | 自托管浏览器埋点 SDK（`@mugsun/track-web`，行为、Web Vitals、错误与会话回放） |
+| [mugsun-uniappx-ui](https://github.com/mugsun/mugsun-uniappx-ui) | `v1.0.1` | 原生 uni-app x 蒸汽模式五端 UI 组件库（151 个组件 + 9 套场景模板） |
+| [mugsun-docs](https://github.com/mugsun/mugsun-docs) | `v1.0.0` | 双语文档站 [docs.mugsun.com](https://docs.mugsun.com/) 与 `llms.txt` 源码 |
+| [mugsun-skills](https://github.com/mugsun/mugsun-skills) | `v1.0.0` | 11 套 Agent Skills 工程化协作技能包（规划、设计、多库迁移、TDD、巡检与审查） |
 
 ## 适合什么项目
 
@@ -60,4 +79,4 @@ flowchart LR
 
 ## 参与贡献
 
-贡献指南、安全漏洞报告方式与 Issue 模板见 [mugsun/.github](https://github.com/mugsun/.github)。
+贡献指南见 [CONTRIBUTING.md](https://github.com/mugsun/.github/blob/main/CONTRIBUTING.md)（[English](https://github.com/mugsun/.github/blob/main/CONTRIBUTING_EN.md)），安全漏洞报告方式与 Issue 模板见 [SECURITY.md](https://github.com/mugsun/.github/blob/main/SECURITY.md) 与 [mugsun/.github](https://github.com/mugsun/.github)。
