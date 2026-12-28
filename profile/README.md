@@ -80,3 +80,7 @@ flowchart LR
 ## 参与贡献
 
 贡献指南见 [CONTRIBUTING.md](https://github.com/mugsun/.github/blob/main/CONTRIBUTING.md)（[English](https://github.com/mugsun/.github/blob/main/CONTRIBUTING_EN.md)），安全漏洞报告方式与 Issue 模板见 [SECURITY.md](https://github.com/mugsun/.github/blob/main/SECURITY.md) 与 [mugsun/.github](https://github.com/mugsun/.github)。
+
+## 社区致谢
+
+感谢 [LINUX DO](https://linux.do/) 社区的技术交流与支持。
